@@ -1,0 +1,52 @@
+<main>
+  <section class="page-heading">
+    <h2>{{ assignmentId ? 'Edit Assignment' : 'Add Assignment' }}</h2>
+  </section>
+
+  @if (auth.user() && ready()) {
+    <form class="form-box" #assignmentForm="ngForm" (ngSubmit)="submit(assignmentForm)">
+      <label for="title">Assignment name</label>
+      <input id="title" type="text" name="title" [(ngModel)]="assignment.title" required>
+
+      <label for="course">Course</label>
+      <input id="course" type="text" name="course" [(ngModel)]="assignment.course" required>
+
+      <label for="dueDate">Due date</label>
+      <input id="dueDate" type="date" name="dueDate" [(ngModel)]="assignment.dueDate" required>
+
+      <label for="priority">Priority</label>
+      <select id="priority" name="priority" [(ngModel)]="assignment.priority">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <label for="status">Status</label>
+      <select id="status" name="status" [(ngModel)]="assignment.status">
+        <option>Not Started</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+      </select>
+
+      <label for="description">Description (optional)</label>
+      <textarea id="description" name="description" [(ngModel)]="assignment.description"></textarea>
+
+      @if (error()) {
+        <p role="alert">{{ error() }}</p>
+      }
+
+      <button class="primary-button" type="submit" [disabled]="assignmentForm.invalid || pending()">
+        Save Assignment
+      </button>
+      <a routerLink="/assignments">Cancel</a>
+    </form>
+  } @else if (auth.user() === null) {
+    <p class="page-heading"><a routerLink="/login">Log in</a> to manage assignments.</p>
+  } @else {
+    @if (error()) {
+      <p class="page-heading" role="alert">{{ error() }} <a routerLink="/assignments">Back to assignments</a></p>
+    } @else {
+      <p class="page-heading" role="status">Loading assignment…</p>
+    }
+  }
+</main>

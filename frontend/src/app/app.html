@@ -1,0 +1,29 @@
+<header>
+  <div id="brand">
+    <div id="logo">TI</div>
+    <div id="brand-text">
+      <h1>TrackIt</h1>
+      <p>Assignment Tracker</p>
+    </div>
+  </div>
+
+  <nav aria-label="Main navigation">
+    <a routerLink="/">Dashboard</a>
+    <a routerLink="/assignments">Assignments</a>
+    @if (auth.user()) {
+      <button type="button" (click)="logout()">Logout</button>
+    } @else if (auth.user() === null) {
+      <a routerLink="/login">Login</a>
+    }
+  </nav>
+</header>
+@if (logoutError()) {
+  <p role="alert">{{ logoutError() }}</p>
+}
+
+<!-- The router displays the current page inside the shared header and footer. -->
+<router-outlet />
+
+<footer>
+  <p>TrackIt | INFR3120 Fall 2026 Project</p>
+</footer>
