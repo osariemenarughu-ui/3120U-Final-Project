@@ -1,0 +1,6 @@
+{
+  "/api/**": {
+    "target": "https://trackit-backend-achj.onrender.com",
+    "changeOrigin": true
+  }
+}

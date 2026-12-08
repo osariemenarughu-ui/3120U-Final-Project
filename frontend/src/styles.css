@@ -1,0 +1,910 @@
+@charset "UTF-8";
+
+
+/* Controls element sizing - Osa */
+* {
+
+    box-sizing: border-box;
+
+}
+
+
+/* Main page styling - Osa */
+body {
+
+    background-color: #f5f6f8;
+
+    color: #252832;
+
+    font-family:
+        Verdana,
+        Geneva,
+        Arial,
+        sans-serif;
+
+    margin: 0px;
+
+    padding: 0px;
+
+}
+
+
+/* Top navigation bar - Osa */
+header {
+
+    width: 100%;
+
+    background-color: white;
+
+    border-bottom:
+        1px solid #e2e4e8;
+
+    padding-top: 15px;
+
+    padding-bottom: 15px;
+
+    padding-left: 4%;
+
+    padding-right: 4%;
+
+}
+
+
+/* Holds the logo and name - Osa */
+#brand {
+
+    display: inline-block;
+
+    width: 40%;
+
+    vertical-align: middle;
+
+}
+
+
+/* TrackIt logo - Osa */
+#logo {
+
+    display: inline-block;
+
+    background-color: #315b7d;
+
+    color: white;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    vertical-align: middle;
+
+}
+
+
+/* Website name beside the logo - Osa */
+#brand-text {
+
+    display: inline-block;
+
+    margin-left: 10px;
+
+    vertical-align: middle;
+
+}
+
+
+#brand-text h1 {
+
+    margin: 0px;
+
+}
+
+
+#brand-text p {
+
+    color: #747b84;
+
+    font-size: 12px;
+
+    margin-top: 3px;
+
+    margin-bottom: 0px;
+
+}
+
+
+/* Navigation links - Osa */
+nav {
+
+    display: inline-block;
+
+    width: 59%;
+
+    text-align: right;
+
+    vertical-align: middle;
+
+}
+
+
+nav a {
+
+    color: #4a515a;
+
+    text-decoration: none;
+
+    margin-left: 20px;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+}
+
+
+/* Navigation hover effect - Joseph */
+nav a:hover {
+
+    background-color: #eef2f5;
+
+    color: #315b7d;
+
+}
+
+
+/* Create Assignment navigation button - Osa */
+.nav-button {
+
+    background-color: #315b7d;
+
+    color: white;
+
+    border-radius: 6px;
+
+}
+
+
+/* Keeps button white when hovering - Joseph */
+nav .nav-button:hover {
+
+    background-color: #24465f;
+
+    color: white;
+
+}
+
+
+/* Main content area - Osa */
+main {
+
+    width: 100%;
+
+    min-height: 80vh;
+
+    padding-bottom: 50px;
+
+}
+
+
+/* Dashboard introduction - Osa */
+#hero {
+
+    width: 92%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    margin-top: 30px;
+
+    padding: 30px;
+
+    background-color: #edf3f7;
+
+    border:
+        1px solid #dde6ec;
+
+    border-radius: 10px;
+
+}
+
+
+.hero-text {
+
+    display: inline-block;
+
+    width: 75%;
+
+    vertical-align: middle;
+
+}
+
+
+/* Small headings - Osa */
+.small-heading {
+
+    color: #728295;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* Main buttons - Osa */
+.primary-button {
+
+    display: inline-block;
+
+    background-color: #315b7d;
+
+    color: white;
+
+    padding: 12px 18px;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+}
+
+
+/* Main button hover - Joseph */
+.primary-button:hover {
+
+    background-color: #24465f;
+
+}
+
+
+.secondary-button {
+
+    display: inline-block;
+
+    background-color: #e8edf1;
+
+    color: #315b7d;
+
+    padding: 10px 16px;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+}
+
+
+/* Secondary button hover - Joseph */
+.secondary-button:hover {
+
+    background-color: #d5dde4;
+
+}
+
+
+/* Dashboard total section - Osa */
+#summary-section {
+
+    width: 92%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    margin-top: 20px;
+
+}
+
+
+/* Individual total boxes - Osa */
+.summary-box {
+
+    display: inline-block;
+
+    width: 23%;
+
+    min-height: 110px;
+
+    margin-right: 1%;
+
+    background-color: white;
+
+    padding: 20px;
+
+    border:
+        1px solid #e1e4e7;
+
+    border-radius: 8px;
+
+    vertical-align: top;
+
+}
+
+
+.summary-box p {
+
+    color: #747b84;
+
+}
+
+
+.summary-box h2 {
+
+    color: #315b7d;
+
+    font-size: 28px;
+
+}
+
+
+/* Main dashboard sections - Osa */
+.dashboard-section {
+
+    width: 92%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    margin-top: 30px;
+
+    padding: 25px;
+
+    background-color: white;
+
+    border:
+        1px solid #e1e4e7;
+
+    border-radius: 10px;
+
+}
+
+
+/* Section headings - Osa */
+.section-heading {
+
+    margin-bottom: 20px;
+
+}
+
+
+.section-heading div {
+
+    display: inline-block;
+
+    width: 70%;
+
+}
+
+
+/* Positions buttons beside headings - Zaki */
+.section-heading .primary-button,
+.section-heading .text-link {
+
+    float: right;
+
+}
+
+
+/* Assignment board - Osa */
+#board {
+
+    width: 100%;
+
+}
+
+
+/* Assignment status columns - Osa */
+.status-column {
+
+    display: inline-block;
+
+    width: 32%;
+
+    min-height: 220px;
+
+    margin-right: 1%;
+
+    padding: 15px;
+
+    vertical-align: top;
+
+    border-radius: 8px;
+
+}
+
+
+/* To Do background - Osa */
+.todo-column {
+
+    background-color: #fff3f2;
+
+}
+
+
+/* In Progress background - Osa */
+.progress-column {
+
+    background-color: #fff9e9;
+
+}
+
+
+/* Completed background - Osa */
+.complete-column {
+
+    background-color: #eef8f3;
+
+}
+
+
+/* Column headings - Osa */
+.column-title {
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* Assignment count inside each column - Osa */
+.column-count {
+
+    float: right;
+
+    background-color: white;
+
+    padding: 3px 8px;
+
+    border-radius: 10px;
+
+}
+
+
+/* Status circles - Osa */
+.status-dot {
+
+    display: inline-block;
+
+    width: 9px;
+
+    height: 9px;
+
+    border-radius: 50%;
+
+    margin-right: 5px;
+
+}
+
+
+.todo-dot {
+
+    background-color: #d86c62;
+
+}
+
+
+.progress-dot {
+
+    background-color: #d8aa38;
+
+}
+
+
+.complete-dot {
+
+    background-color: #58a57c;
+
+}
+
+
+/* Individual assignment cards - Osa */
+.assignment-card {
+
+    background-color: white;
+
+    padding: 15px;
+
+    margin-bottom: 12px;
+
+    border:
+        1px solid #e4e6e8;
+
+    border-radius: 7px;
+
+    box-shadow:
+        2px 2px 5px #dddddd;
+
+}
+
+
+.assignment-card h3 {
+
+    margin-top: 0px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.assignment-card p {
+
+    color: #6c737c;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+
+    margin-bottom: 5px;
+
+}
+
+
+/* Edit link on assignment cards - Joseph */
+.assignment-card a {
+
+    display: inline-block;
+
+    margin-top: 8px;
+
+    color: #315b7d;
+
+    text-decoration: none;
+
+}
+
+
+/* Card Edit link hover - Joseph */
+.assignment-card a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* Assignment table area - Osa */
+.table-container {
+
+    width: 100%;
+
+    overflow: auto;
+
+    margin-bottom: 20px;
+
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+
+/* Table headings - Osa */
+th {
+
+    background-color: #f6f7f8;
+
+    color: #666e77;
+
+    padding: 13px;
+
+    text-align: left;
+
+    border-bottom:
+        1px solid #dddddd;
+
+}
+
+
+/* Table information - Osa */
+td {
+
+    padding: 13px;
+
+    border-bottom:
+        1px solid #eeeeee;
+
+}
+
+
+/* Edit buttons inside tables - Joseph */
+td a {
+
+    display: inline-block;
+
+    background-color: #315b7d;
+
+    color: white;
+
+    padding: 7px 12px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+}
+
+
+/* Edit button hover - Joseph */
+td a:hover {
+
+    background-color: #24465f;
+
+}
+
+
+/* Link to the All Assignments page - Zaki */
+.text-link {
+
+    color: #315b7d;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+
+/* All Assignments link hover - Zaki */
+.text-link:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* Message when there are no assignments - Zaki */
+#emptyMessage {
+
+    color: #747b84;
+
+    padding-top: 15px;
+
+    padding-bottom: 15px;
+
+}
+
+
+/* Form page heading - Osa */
+.page-heading {
+
+    width: 92%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    margin-top: 30px;
+
+}
+
+
+.page-heading p {
+
+    color: #626a74;
+
+}
+
+
+/* Form section - Osa */
+.form-section {
+
+    width: 92%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    margin-top: 20px;
+
+}
+
+
+/* Form container - Osa */
+.form-box {
+
+    width: 65%;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border:
+        1px solid #e1e4e7;
+
+    border-radius: 10px;
+
+}
+
+
+.form-box label {
+
+    font-weight: bold;
+
+}
+
+
+/* Form inputs - Osa */
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"],
+.form-box input[type="date"],
+.form-box select,
+.form-box textarea {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 6px;
+
+    border:
+        1px solid #cfd4d9;
+
+    border-radius: 5px;
+
+    font-family:
+        Verdana,
+        Geneva,
+        Arial,
+        sans-serif;
+
+}
+
+
+/* Lets the description box resize - Joseph */
+.form-box textarea {
+
+    resize: vertical;
+
+}
+
+
+/* Form buttons - Osa */
+.form-box input[type="submit"],
+.form-box input[type="reset"] {
+
+    background-color: #315b7d;
+
+    color: white;
+
+    padding: 10px 16px;
+
+    border: 0px;
+
+    border-radius: 5px;
+
+    margin-right: 8px;
+
+    cursor: pointer;
+
+}
+
+
+/* Form button hover - Joseph */
+.form-box input[type="submit"]:hover,
+.form-box input[type="reset"]:hover {
+
+    background-color: #24465f;
+
+}
+
+
+/* Website footer - Osa */
+footer {
+
+    width: 100%;
+
+    background-color: white;
+
+    color: #747b84;
+
+    text-align: center;
+
+    padding: 18px;
+
+    border-top:
+        1px solid #e1e4e7;
+
+}
+
+
+/* Changes the layout on smaller screens - Osa */
+@media only screen
+and (max-width: 800px) {
+
+
+    #brand {
+
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+
+    /* Stacks navigation links - Joseph */
+    nav {
+
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+        margin-top: 15px;
+
+    }
+
+
+    nav a {
+
+        display: block;
+
+        width: 80%;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+        margin-top: 5px;
+
+        margin-bottom: 5px;
+
+    }
+
+
+    .hero-text {
+
+        display: block;
+
+        width: 100%;
+
+    }
+
+
+    .summary-box {
+
+        display: block;
+
+        width: 100%;
+
+        margin-bottom: 10px;
+
+    }
+
+
+    .status-column {
+
+        display: block;
+
+        width: 100%;
+
+        margin-bottom: 15px;
+
+    }
+
+
+    .form-box {
+
+        width: 95%;
+
+    }
+
+
+}

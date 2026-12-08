@@ -1,0 +1,57 @@
+<main>
+  <section id="hero">
+    <div class="hero-text">
+      <p class="small-heading">STUDENT DASHBOARD</p>
+      <h2>Stay on top of your school work.</h2>
+      <p>Track assignments, due dates, priorities, and progress from one simple dashboard.</p>
+    </div>
+    @if (auth.user()) {
+      <a class="primary-button" routerLink="/assignments/new">Add Assignment</a>
+    }
+  </section>
+
+  @if (auth.user()) {
+    @if (loading()) {
+      <p class="page-heading" role="status">Loading assignments…</p>
+    } @else if (error()) {
+      <p class="page-heading" role="alert">{{ error() }}</p>
+    } @else {
+      <section id="summary-section" aria-label="Assignment totals">
+        <div class="summary-box">
+          <p>Total Assignments</p>
+          <h2>{{ assignments().length }}</h2>
+        </div>
+        @for (column of columns(); track column.label) {
+          <div class="summary-box">
+            <p>{{ column.label }}</p>
+            <h2>{{ column.items.length }}</h2>
+          </div>
+        }
+      </section>
+
+      <section class="dashboard-section">
+        <div class="section-heading">
+          <h2>Current Assignments</h2>
+          <a class="text-link" routerLink="/assignments">View All Assignments</a>
+        </div>
+        <div id="board">
+          @for (column of columns(); track column.label) {
+            <div [class]="'status-column ' + column.style + '-column'">
+              <div class="column-title">
+                <span [class]="'status-dot ' + column.style + '-dot'"></span>
+                {{ column.label }}
+                <span class="column-count">{{ column.items.length }}</span>
+              </div>
+              @for (assignment of column.items; track assignment._id) {
+                <article class="assignment-card">
+                  <h3>{{ assignment.title }}</h3>
+                  <p>{{ assignment.course }} · {{ assignment.dueDate }}</p>
+                </article>
+              }
+            </div>
+          }
+        </div>
+      </section>
+    }
+  }
+</main>

@@ -1,0 +1,2 @@
+/api/* https://trackit-backend-achj.onrender.com/api/:splat 200
+/* /index.html 200
