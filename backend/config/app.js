@@ -6,6 +6,7 @@ let session = require('express-session');
 let MongoStore = require('connect-mongo');
 
 let authRouter = require('../routes/auth');
+let assignmentRouter = require('../routes/assignments');
 
 let app = express();
 
@@ -63,10 +64,10 @@ app.use(session({
 
 }));
 
-// Require JSON for requests that modify data
+// Require JSON for API requests that send data in the body.
 app.use('/api', function(req, res, next) {
 
-    if (['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method)
+    if (['POST', 'PUT', 'PATCH'].includes(req.method)
         && !req.is('application/json')) {
 
         return res.status(415).json({
@@ -84,6 +85,7 @@ app.get('/', function(req, res) {
 
 // Connect authentication routes
 app.use('/api/auth', authRouter);
+app.use('/api/assignments', assignmentRouter);
 
 // Handle missing pages
 app.use(function(req, res) {
