@@ -56,3 +56,9 @@ All of this  project was created using concepts taught in class including:
 - Browser Local Storage
 - localStorage.setItem()
 - localStorage.getItem()
+
+
+References- external code 
+Express Session: https://expressjs.com/en/resources/middleware/session/
+Express Middleware: https://expressjs.com/en/guide/writing-middleware/
+bcrypt.js: https://github.com/dcodeIO/bcrypt.js
