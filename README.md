@@ -12,17 +12,6 @@ Create `backend/.env` locally with `MONGODB_URI` set to the team’s database co
 
 Create a Node web service for the Git branch containing Version 2. Set the root directory to `backend`, the build command to `npm ci`, and the start command to `npm start`. Set `MONGODB_URI`, `SESSION_SECRET`, and `NODE_ENV=production` in Render's environment settings. Render supplies `PORT`. Use the service's outbound IP ranges when setting up Atlas network access.
 
-## Partner 3 handoff
-
-Send JSON with `Content-Type: application/json` for `POST` and `PUT`. Register at `POST /api/auth/register` using `username`, `password`, `email`, and `displayName`. Log in at `POST /api/auth/login` with `username` and `password`. Keep the `trackit.sid` cookie for later requests. `GET /api/auth/user` returns the current user or `null`. Log out with `POST /api/auth/logout` and a JSON body of `{}`.
-
-| Method | Path | Success |
-| --- | --- | --- |
-| GET | `/api/assignments` | `200` with an array of the signed in user’s assignments |
-| GET | `/api/assignments/:id` | `200` with one assignment |
-| POST | `/api/assignments` | `201` with the created assignment |
-| PUT | `/api/assignments/:id` | `200` with the saved assignment |
-| DELETE | `/api/assignments/:id` | `204` with an empty response |
 
 Use the assignment’s MongoDB `_id` in the URL. Send `title`, `course`, and `dueDate` (`YYYY-MM-DD`) when creating or updating. Optional values are `priority` (`Low`, `Medium`, `High`), `status` (`Not Started`, `In Progress`, `Completed`), and `description`. Omitting optional fields on create uses the model defaults. Omitting them on update keeps their saved values.
 
@@ -45,7 +34,5 @@ Run these checks against the local backend first, then repeat with the deployed 
 - **INFR3120 MongoDB lecture**. Course concepts for MongoDB collections, documents, and CRUD.
 - **INFR3120 Tutorial Activity 2A, Setting Up MongoDB Atlas and Connecting with MongoDB Compass**. Course reference for Atlas database users, IP access, and connection strings.
 - **Team TrackIt repository, Version 1, commit `28823a6`**. The existing EJS forms and storage script supplied the assignment fields and valid choices. The backend supplied the login middleware, session user ID, and database configuration. Partner 1's original source comments remain in their code.
-- **OpenAI assistance with deployment and documentation**. Helped troubleshoot the MongoDB connection during deployment to Render and format the README.
 - **Assignment API authorship**. OpenAI also helped draft the assignment API.
-- **Render, deployment configuration reference**. [Deploy a Node Express App](https://render.com/docs/deploy-node-express-app), [Monorepo Support](https://render.com/docs/monorepo-support), [Environment Variables and Secrets](https://render.com/docs/configure-environment-variables), and [Outbound IP Addresses](https://render.com/docs/outbound-ip-addresses). Used for the deployment settings in this README.
 
