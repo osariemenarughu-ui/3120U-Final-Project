@@ -1,58 +1,29 @@
-TrackIt - Assignment Tracker
-TrackIt is a web application created for the INFR3120 Web and Scripting Programming project.
+Team Contributions
 
-TrackIt allows students to organize their school assignments in one place. Users can create assignments, enter course information and due dates, select a priority and status, and add notes about the assignment.
+osariemen – Backend and Authentication
+Set up the backend and connected it to MongoDB Atlas.
+Created the registration, login and logout functionality.
+Added password hashing to protect user passwords.
+Created middleware to ensure only logged-in users can access protected features.
 
-The Dashboard displays assignments based on their current status. Assignments are separated into To Do, In Progress, and Completed sections. The application also provides an All Assignments page and allows existing assignments to be edited.
+joeseph  – Database and CRUD Operations
 
+Created the database model for storing assignments.
+Added functionality to create, view, edit and delete assignments.
+Protected editing and deleting features using authentication middleware.
+Tested and deployed the backend to the cloud.
 
-Osa worked on the main application structure and Dashboard.
-- Express application setup
-- EJS configuration
-- Dashboard page
-- Create Assignment page
-- Create Assignment JavaScript
-- Dashboard JavaScript
-- Assignment status board
-- Dashboard counters
-- Main website layout and CSS
+zaki  – Frontend Development
+Developed the website interface using Angular.
+Connected the frontend to the backend.
+Created the login and registration pages.
+Updated the navigation based on whether a user is logged in.
+Improved the website's appearance and deployed the frontend.
 
-Zaki worked on the All Assignments feature.
-- All Assignments route
-- All Assignments EJS page
-- Assignments JavaScript
-- Assignment table
-- Navigation to the Assignments page
-- All Assignments page styling
+Course Resources
 
-Joseph worked on the Edit Assignment feature and final interface improvements.
-
-Main contributions:
-- Edit Assignment route
-- Edit Assignment EJS page
-- Edit Assignment JavaScript
-- Edit buttons
-- Updating existing assignments
-- Button and hover styling
-- Final responsive layout improvements
-
-
-All of this  project was created using concepts taught in class including:
-
-- Node.js and Express
-- Express routes
-- EJS
-- HTML forms
-- CSS layouts
-- Responsive design and media queries
-- JavaScript variables, objects, functions, loops, and conditionals
-- DOM manipulation
-- querySelector
-- createElement
-- appendChild
-- textContent
-- Event listeners
-- DOMContentLoaded
-- Browser Local Storage
-- localStorage.setItem()
-- localStorage.getItem()
+MEAN Stack Development lecture slides.
+MongoDB lecture slides.
+CRUD Part-1 class project.
+MongoDB Cloud Deployment tutorial.
+JavaScript, HTML and CSS lecture materials.
